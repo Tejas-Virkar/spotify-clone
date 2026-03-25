@@ -1,0 +1,3 @@
+# This is a placeholder for demo audio files
+# In a real application, you would add actual MP3 files here
+# For now, we'll handle missing files gracefully in the frontend

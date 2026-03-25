@@ -1,0 +1,14 @@
+# Demo Audio Placeholder
+# This file represents where actual MP3 files would be stored
+# For demo purposes, the app will use online audio sources
+# In production, you would add actual MP3 files here like:
+# - shape-of-you.mp3
+# - dance-monkey.mp3
+# - blinding-lights.mp3
+# etc.
+
+# Current Setup:
+# - Frontend gracefully handles missing files
+# - Falls back to online demo audio
+# - Shows proper loading states
+# - No audio errors in console
